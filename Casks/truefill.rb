@@ -1,9 +1,9 @@
 cask "truefill" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.2"
-  sha256 arm:   "541333fc91e0ae857eb693c424d13a248b03281ea137808b8bc3e9fa32e19ef7",
-         intel: "7d7206a005994421aca8d5c74e96021b6a902a6c33ffacc21789bc7492657cc6"
+  version "0.1.3"
+  sha256 arm:   "02c6098fbaae431c6990f5f086bd0c2fc5878e57f6a826488dc9efcd831569e1",
+         intel: "dfe3b5389efa24d248b1bc90f3afc478efbee940a6991ab14c1963a0cd1e7eae"
 
   url "https://github.com/tuantqse90/truefill/releases/download/v#{version}/Truefill_#{version}_#{arch}.dmg"
   name "Truefill"
